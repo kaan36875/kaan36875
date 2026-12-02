@@ -11,6 +11,7 @@ I combine a civil engineering background with hands-on software development to a
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**Clashflow**](https://github.com/kaan36875/clashflow) | Atlassian Forge app that turns BCF clash reports into Jira issues, syncs weekly coordination rounds without duplicates, exports back to BCF 2.1, and includes a Rovo agent that answers coordination questions and writes meeting reports to Confluence. Codegeist 2026 entry | TypeScript, React, Atlassian Forge, Rovo, BCF |
 | [**BIMDelta**](https://github.com/kaan36875/BIMDelta) · [Live demo](https://bimdelta.vercel.app/) | Compare two IFC model versions in 3D: added, removed and modified elements, property diffs, natural-language queries | Python, IfcOpenShell, FastAPI, React, TypeScript, three.js |
 | [**BIM Quality Checker**](https://github.com/kaan36875/bim-quality-checker) · [AppStore](https://apps.autodesk.com/RVT/en/Detail/Index?id=242199536006416747&appLang=en&os=Win64&mode=preview&autostart=True&loginRequired=True) | Revit add-in that checks model quality against configurable rules, auto-fixes issues, exports HTML & BCF reports. Available in the Autodesk App Store | C#, Revit API, WPF, .NET |
 | [**ÉireSite**](https://github.com/kaan36875/eiresite) · [Live demo](https://eiresite.streamlit.app/) | Renewable energy site screening for Ireland: two-phase GIS multi-criteria analysis using Irish open data | Python, GeoPandas, Streamlit |
